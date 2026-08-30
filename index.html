@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffe Shop</title>
+<meta name="description" content="Small-batch coffee, roasted weekly. Visit Ember & Oak for espresso, cold brew, and a seat that's yours for as long as you need it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=DM+Sans:ital,wght@0,400..700;1,400..700&family=Roboto+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="ring-mark ring-mark--hero" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo">M<span>O</span>Ka</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="menu-link" id="siteNav">
+      <a href="#top">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Roasted in small batches, every Tuesday</p>
+      <h1>Start Your Day<br>With Fresh Coffee</h1>
+      <p class="hero-copy">A cup poured slower than the ones you're used to &mdash; twelve origins,
+        one roaster, and a bar built for the first sip of the day.</p>
+
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">Order Now</a>
+        <a href="#menu" class="btn btn-ghost">View the Menu</a>
+      </div>
+
+      <dl class="hero-stats">
+        <div><dt>06:30</dt><dd>Opens daily</dd></div>
+      </dl>
+    </div>  
+  </section>
+
+  <!-- MENU -->
+  <section class="section menu" id="menu">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--dark">The Menu</p>
+      <h2 class="section-title">Small Batch,<br>Big Flavor</h2>
+
+      <div class="menu-grid">
+
+        <article class="menu-card">
+          <div class="menu-card-top">
+            <h3>Espresso</h3>
+            <span class="price">$3.50</span>
+          </div>
+          <p>Double shot, pulled tight. Dark cocoa and a citrus finish that lingers.</p>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-top">
+            <h3>Oat Latte</h3>
+            <span class="price">$4.75</span>
+          </div>
+          <p>Steamed oat milk over espresso, poured for a soft, rounded body.</p>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-top">
+            <h3>Cappuccino</h3>
+            <span class="price">$4.25</span>
+          </div>
+          <p>Equal parts espresso, milk, and foam. Dusted with cinnamon on request.</p>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-top">
+            <h3>Cold Brew</h3>
+            <span class="price">$4.50</span>
+          </div>
+          <p>Steeped eighteen hours. Low acid, high clarity, served over one big cube.</p>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-top">
+            <h3>Pour Over</h3>
+            <span class="price">$5.00</span>
+          </div>
+          <p>Single origin, brewed to order at the bar while you wait and watch.</p>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-top">
+            <h3>Mocha</h3>
+            <span class="price">$5.25</span>
+          </div>
+          <p>Dark chocolate melted into espresso, topped with barely-sweet cream.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="ring-mark ring-mark--about" aria-hidden="true"></div>
+    <div class="wrap about-inner">
+      <div class="about-text">
+        <p class="eyebrow">Since 2016</p>
+        <h2 class="section-title">A Counter Worth<br>Coming Back To</h2>
+        <p>MOKA started as a single roaster in the back room of a bike shop.
+          Ten years on, we still roast in-house, cup every batch before it's served, and keep
+          the bar small enough that we learn your order by the second visit.</p>
+        <p>No syrup pumps, no rush. Just good beans, treated properly, handed to you by
+          someone who tastes the coffee before you do.</p>
+      </div>
+      <div class="about-quote">
+        <p class="quote-mark">&ldquo;</p>
+        <p class="quote-text">We don't chase trends. We chase the batch that tastes right, then we make it again.</p>
+        <p class="quote-attr">&mdash; Head Roaster, Ember &amp; Oak</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section testimonials" id="testimonials">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--dark">Testimonials</p>
+      <h2 class="section-title">What The Regulars Say</h2>
+
+      <div class="testimonial-grid">
+        <blockquote class="testimonial-card">
+          <p>&ldquo;Best pour over in the neighborhood, hands down. I've tried to replicate it at home and it's just not the same.&rdquo;</p>
+          <cite>Youssef M.</cite>
+        </blockquote>
+
+        <blockquote class="testimonial-card">
+          <p>&ldquo;The cold brew is dangerously smooth. I come in for one cup and leave with a bag of beans every time.&rdquo;</p>
+          <cite>Salma A.</cite>
+        </blockquote>
+
+        <blockquote class="testimonial-card">
+          <p>&ldquo;Quiet enough to work, warm enough to linger. It's become my actual second office.&rdquo;</p>
+          <cite>Karim T.</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="ring-mark ring-mark--contact" aria-hidden="true"></div>
+    <div class="wrap contact-inner">
+      <div class="contact-info">
+        <p class="eyebrow">Visit Us</p>
+        <h2 class="section-title">Come Say Hello</h2>
+        <ul class="info-list">
+          <li><strong>Address</strong><span> Corniche Street, Alexandria</span></li>
+          <li><strong>Hours</strong><span>Mon&ndash;Sun, 6:30am &ndash; 9:00pm</span></li>
+          <li><strong>Phone</strong><span>+20 3 123 4567</span></li>
+        </ul>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" placeholder="Your name" required>
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="4" placeholder="Tell us what's on your mind" required></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a href="#top" class="logo">M<span>O</span>Ka</a>
+    <p>&copy; <span id="year"></span> Moka Coffee House. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="https://www.facebook.com/share/19BNLynp1c/?mibextid=wwXIfr" aria-label="Facebook">Facebook</a>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
